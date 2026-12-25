@@ -35,3 +35,7 @@ Copy `SKILL.md` into your agent's skills directory, or paste it into your agent'
 ## License
 
 AGPL-3.0
+
+---
+
+Part of the open skill library maintained at [yunkuaichuang.com](https://yunkuaichuang.com?utm_source=github&utm_medium=readme&utm_campaign=dedup-remake-workflow).
